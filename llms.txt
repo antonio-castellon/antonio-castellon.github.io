@@ -26,6 +26,7 @@ Public products on the Castellon.CH site:
 - [Grok Usage / Usage Meter for Grok](https://castellon.ch/#products-mobile): Unofficial Android app that shows current Grok token usage in percent across build, chat and bots, read from the official Grok dashboard. Formerly grok-usage. GitHub: https://github.com/antonio-castellon/grok-usage Google Play: https://play.google.com/store/apps/details?id=ch.castellon.grok.usage Privacy: https://castellon.ch/grok-usage.privacy Terms: https://castellon.ch/grok-usage.terms
 - [Swiss Jass](https://castellon.ch/#products-games): Offline Swiss Jass card game for Android. Free, with ads between hands and a one-time “Remove ads” in-app purchase. Audience 13+. Languages: German, French, Italian, Romansh, English. Google Play: https://play.google.com/store/apps/details?id=ch.castellon.swiss_jass Privacy: https://castellon.ch/swiss-jass.privacy
 - [Oros y Copas](https://castellon.ch/oros-y-copas.privacy): Offline collection of 42 Spanish-deck card games against AI, for Android and iOS (package / Bundle ID es.orosycopas). Privacy policy is published on castellon.ch; the product is not listed on the homepage.
+- [Vector Nine](https://castellon.ch/vector-nine.privacy): Offline 3×3 tactical card game for Android and iOS (package / Bundle ID ch.castellon.vectornine). Privacy policy is published on castellon.ch; the product is not listed on the homepage.
 
 ## Case studies
 
