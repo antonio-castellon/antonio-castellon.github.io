@@ -1,0 +1,22 @@
+# Cloudflare Pages custom headers for castellon.ch
+# https://developers.cloudflare.com/pages/configuration/headers/
+#
+# HSTS omits includeSubDomains and preload so product subdomains
+# (sonar, agentdesk, anonimator) are not forced onto this policy
+# if any of them are not HTTPS-ready.
+#
+# CSP allows:
+# - self-hosted CSS, fonts, images, video
+# - inline scripts/styles already used on index.html and subpages
+# - JSON-LD blocks
+# - Font Awesome kit (kit.fontawesome.com + ka-f.fontawesome.com)
+# - case-study fonts from fonts.cdnfonts.com
+# - Cloudflare email-decode script on this origin (/cdn-cgi/...)
+# - mailto: form actions on product pages
+
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self' mailto:; script-src 'self' 'unsafe-inline' https://kit.fontawesome.com https://ka-f.fontawesome.com; style-src 'self' 'unsafe-inline' https://fonts.cdnfonts.com https://ka-f.fontawesome.com; font-src 'self' data: https://fonts.cdnfonts.com https://ka-f.fontawesome.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://kit.fontawesome.com https://ka-f.fontawesome.com; worker-src 'self'; manifest-src 'self'
